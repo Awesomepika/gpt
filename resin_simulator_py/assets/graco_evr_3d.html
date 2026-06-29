@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Graco EVR Resin Digital Twin</title>
+<style>
+  body{margin:0;background:#0b1320;color:#dce7ff;font-family:Inter,Arial,sans-serif;overflow:hidden}
+  #wrap{position:relative;height:720px;background:linear-gradient(180deg,#123b6d,#0b1320 62%)}
+  .floor{position:absolute;left:0;right:0;bottom:0;height:34%;background:repeating-linear-gradient(90deg,rgba(255,255,255,.08) 0 1px,transparent 1px 80px),repeating-linear-gradient(0deg,rgba(255,255,255,.06) 0 1px,transparent 1px 80px),linear-gradient(#2b3440,#141a22);transform:skewY(-3deg);transform-origin:bottom}
+  .curtain{position:absolute;inset:0 0 34% 0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 2px,transparent 2px 48px)}
+  .machine{position:absolute;left:33%;top:25%;width:28%;height:42%;background:linear-gradient(135deg,#cfd4d8,#747d86);border-radius:16px;box-shadow:0 35px 70px #0008,inset 0 0 35px #fff6;border:2px solid #e4e8ec}
+  .label{position:absolute;left:12%;top:12%;background:#101820;color:#fff;padding:8px 16px;border-radius:4px;font-weight:700;letter-spacing:2px}.evr{left:12%;top:27%;background:#e8edf2;color:#233}
+  .estop{position:absolute;right:12%;top:20%;width:34px;height:34px;border-radius:50%;background:#d71920;box-shadow:0 0 0 8px #f4c542}
+  .hmi-post{position:absolute;left:47%;top:9%;width:12px;height:110px;background:#111}.hmi{position:absolute;left:41%;top:4%;width:145px;height:78px;background:#111;border:8px solid #202630;border-radius:8px;box-shadow:0 18px 35px #0008}.hmi:after{content:'ADM / HMI';position:absolute;inset:12px;background:#1d74d8;color:#eaf4ff;display:flex;align-items:center;justify-content:center;font-weight:700}
+  .pump{position:absolute;left:12%;top:49%;width:23%;height:12%;background:linear-gradient(90deg,#99a3aa,#e7ecef,#89939c);border-radius:40px;box-shadow:0 25px 45px #0008}.pump:before{content:'';position:absolute;right:-55px;top:18px;width:70px;height:26px;background:#b8c0c6;border-radius:6px}.gauge{position:absolute;left:29%;top:39%;width:52px;height:52px;background:#eef;border:7px solid #323b44;border-radius:50%}.gauge:after{content:'';position:absolute;left:23px;top:9px;width:3px;height:22px;background:#d71920;transform:rotate(45deg);transform-origin:bottom}
+  .tank{position:absolute;left:7%;top:24%;width:14%;height:30%;background:linear-gradient(90deg,#7d8790,#d9dee2,#727b83);border-radius:45px 45px 12px 12px;box-shadow:0 22px 45px #0008}.skid{position:absolute;left:5%;top:56%;width:30%;height:8px;background:#222;box-shadow:0 40px 0 #222}
+  .robot-base{position:absolute;right:14%;top:59%;width:95px;height:55px;background:#edf2f7;border-radius:50%;box-shadow:0 22px 35px #0008}.arm1,.arm2{position:absolute;background:#f8fbff;border:8px solid #cfd7df;border-radius:36px;box-shadow:0 18px 35px #0007}.arm1{right:17%;top:39%;width:70px;height:205px;transform:rotate(22deg)}.arm2{right:25%;top:31%;width:62px;height:190px;transform:rotate(-58deg)}.head{position:absolute;right:34%;top:48%;width:38px;height:74px;background:#222;border-radius:10px}.jig{position:absolute;right:27%;top:64%;width:180px;height:58px;background:rgba(180,210,235,.42);border:2px solid #bfe3ff;border-radius:10px}
+  .hose{position:absolute;border:10px solid #111;border-bottom:0;border-radius:50% 50% 0 0;filter:drop-shadow(0 18px 12px #0008)}.h1{left:23%;top:13%;width:38%;height:28%}.h2{left:48%;top:18%;width:30%;height:28%;border-color:#18202a}
+  .light{position:absolute;top:0;width:260px;height:180px;background:radial-gradient(ellipse at top,rgba(255,255,255,.42),transparent 65%)}.l1{left:18%}.l2{right:18%}
+  .viewbar{position:absolute;right:24px;top:18px;display:flex;gap:8px}.viewbar button{background:#13243d;color:#dce7ff;border:1px solid #5274a7;border-radius:18px;padding:8px 12px;font-weight:700}
+</style>
+</head>
+<body><div id="wrap"><div class="curtain"></div><div class="light l1"></div><div class="light l2"></div><div class="floor"></div><div class="hose h1"></div><div class="hose h2"></div><div class="tank"></div><div class="skid"></div><div class="pump"></div><div class="gauge"></div><div class="machine"><div class="label">GRACO</div><div class="label evr">EVR</div><div class="estop"></div></div><div class="hmi-post"></div><div class="hmi"></div><div class="robot-base"></div><div class="arm1"></div><div class="arm2"></div><div class="head"></div><div class="jig"></div><div class="viewbar"><button>ISO</button><button>FRONT</button><button>TOP</button><button>SIDE</button></div></div></body></html>
